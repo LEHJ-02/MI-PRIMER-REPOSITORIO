@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1e3fae",
+              "background-light": "#f6f6f8",
+              "background-dark": "#121520",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<title>Estadística I - Asistencia</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden pb-20">
+<!-- Header -->
+<header class="flex items-center bg-white dark:bg-slate-900 p-4 sticky top-0 z-10 border-b border-slate-200 dark:border-slate-800 justify-between">
+<div class="text-primary flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</div>
+<h1 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">Estadística I - Asistencia</h1>
+<div class="flex w-10 items-center justify-end">
+<button class="flex cursor-pointer items-center justify-center rounded-lg size-10 bg-transparent text-slate-900 dark:text-slate-100">
+<span class="material-symbols-outlined text-2xl">notifications</span>
+</button>
+</div>
+</header>
+<!-- Summary Cards Section -->
+<section class="flex flex-wrap gap-3 p-4">
+<div class="flex min-w-[140px] flex-1 flex-col gap-1 rounded-xl p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Overall Attendance</p>
+<div class="flex items-end gap-2">
+<p class="text-primary text-2xl font-bold leading-tight">85%</p>
+<span class="text-emerald-500 text-xs font-bold mb-1">↑ 2%</span>
+</div>
+</div>
+<div class="flex min-w-[140px] flex-1 flex-col gap-1 rounded-xl p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Students at Risk</p>
+<p class="text-rose-600 dark:text-rose-400 text-2xl font-bold leading-tight">5</p>
+</div>
+<div class="flex min-w-[140px] flex-1 flex-col gap-1 rounded-xl p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Classes Left</p>
+<p class="text-slate-900 dark:text-slate-100 text-2xl font-bold leading-tight">12</p>
+</div>
+</section>
+<!-- Recent Lessons Horizontal Scroll -->
+<section class="py-2">
+<h3 class="text-slate-900 dark:text-slate-100 text-base font-bold px-4 mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">history</span>
+                Recent Lessons
+            </h3>
+<div class="flex overflow-x-auto px-4 gap-3 no-scrollbar pb-2">
+<!-- Lesson Card -->
+<div class="flex flex-col gap-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-3 min-w-[120px] shadow-sm">
+<div class="w-full bg-primary/10 rounded-lg aspect-video flex items-center justify-center" data-alt="Blue abstract pattern for statistics class">
+<span class="material-symbols-outlined text-primary">bar_chart</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-slate-100 text-sm font-bold">92%</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">24 Oct</p>
+</div>
+</div>
+<!-- Lesson Card -->
+<div class="flex flex-col gap-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-3 min-w-[120px] shadow-sm">
+<div class="w-full bg-primary/10 rounded-lg aspect-video flex items-center justify-center" data-alt="Blue abstract pattern for statistics class">
+<span class="material-symbols-outlined text-primary">analytics</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-slate-100 text-sm font-bold">88%</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">22 Oct</p>
+</div>
+</div>
+<!-- Lesson Card -->
+<div class="flex flex-col gap-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-3 min-w-[120px] shadow-sm">
+<div class="w-full bg-rose-50 dark:bg-rose-900/20 rounded-lg aspect-video flex items-center justify-center" data-alt="Red abstract pattern for statistics class">
+<span class="material-symbols-outlined text-rose-500">warning</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-slate-100 text-sm font-bold">79%</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">17 Oct</p>
+</div>
+</div>
+<!-- Lesson Card -->
+<div class="flex flex-col gap-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-3 min-w-[120px] shadow-sm">
+<div class="w-full bg-primary/10 rounded-lg aspect-video flex items-center justify-center" data-alt="Blue abstract pattern for statistics class">
+<span class="material-symbols-outlined text-primary">insights</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-slate-100 text-sm font-bold">95%</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">15 Oct</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Search and Roster List -->
+<section class="p-4 flex flex-col gap-4">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+<input class="w-full pl-10 pr-4 py-3 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-sm" placeholder="Search students..." type="text"/>
+</div>
+<div class="flex flex-col bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
+<div class="p-4 border-b border-slate-100 dark:border-slate-800 flex justify-between items-center">
+<h3 class="text-slate-900 dark:text-slate-100 font-bold">Student Roster</h3>
+<span class="text-xs font-medium text-slate-500 dark:text-slate-400">Showing 42 Students</span>
+</div>
+<!-- Student List Item -->
+<div class="flex items-center justify-between p-4 border-b border-slate-50 dark:border-slate-800/50 last:border-0">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary font-bold text-sm">JS</div>
+<div>
+<p class="text-slate-900 dark:text-slate-100 text-sm font-semibold">Julian Sanchez</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">ID: 2023-0142</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="text-right">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-bold">94%</p>
+<p class="text-slate-500 dark:text-slate-400 text-[10px] uppercase">Attendance</p>
+</div>
+<div class="size-3 rounded-full bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.4)]"></div>
+</div>
+</div>
+<!-- Student List Item -->
+<div class="flex items-center justify-between p-4 border-b border-slate-50 dark:border-slate-800/50 last:border-0">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary font-bold text-sm">MA</div>
+<div>
+<p class="text-slate-900 dark:text-slate-100 text-sm font-semibold">Maria Almonte</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">ID: 2023-0288</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="text-right">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-bold">76%</p>
+<p class="text-slate-500 dark:text-slate-400 text-[10px] uppercase">Attendance</p>
+</div>
+<div class="size-3 rounded-full bg-amber-400 shadow-[0_0_8px_rgba(251,191,36,0.4)]"></div>
+</div>
+</div>
+<!-- Student List Item -->
+<div class="flex items-center justify-between p-4 border-b border-slate-50 dark:border-slate-800/50 last:border-0">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-rose-50 dark:bg-rose-900/20 flex items-center justify-center text-rose-600 font-bold text-sm">PL</div>
+<div>
+<p class="text-slate-900 dark:text-slate-100 text-sm font-semibold">Pedro Luna</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">ID: 2023-0091</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="text-right">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-bold">62%</p>
+<p class="text-slate-500 dark:text-slate-400 text-[10px] uppercase">Attendance</p>
+</div>
+<div class="size-3 rounded-full bg-rose-500 shadow-[0_0_8px_rgba(244,63,94,0.4)]"></div>
+</div>
+</div>
+<!-- Student List Item -->
+<div class="flex items-center justify-between p-4 border-b border-slate-50 dark:border-slate-800/50 last:border-0">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary font-bold text-sm">CR</div>
+<div>
+<p class="text-slate-900 dark:text-slate-100 text-sm font-semibold">Carmen Reyes</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">ID: 2023-0512</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="text-right">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-bold">89%</p>
+<p class="text-slate-500 dark:text-slate-400 text-[10px] uppercase">Attendance</p>
+</div>
+<div class="size-3 rounded-full bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.4)]"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-4 pb-6 pt-3 flex justify-between items-center z-20">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<p class="text-[10px] font-bold uppercase tracking-tighter">Dashboard</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined text-2xl">group</span>
+<p class="text-[10px] font-bold uppercase tracking-tighter">Roster</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined text-2xl">monitoring</span>
+<p class="text-[10px] font-bold uppercase tracking-tighter">Reports</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined text-2xl">settings</span>
+<p class="text-[10px] font-bold uppercase tracking-tighter">Settings</p>
+</a>
+</nav>
+</div>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</body></html>
